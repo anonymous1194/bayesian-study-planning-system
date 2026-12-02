@@ -1,0 +1,46 @@
+# command : python tests.py
+# python  : 3.13.5 on Linux
+# run at  : 2026-12-02 06:41:16
+# exit    : 0
+
+
+--- stderr ---
+test_scenarios_json_produces_different_behaviour (__main__.TestAdaptationAcrossScenarios.test_scenarios_json_produces_different_behaviour) ... ok
+test_ics_export_is_well_formed_and_escaped (__main__.TestCalendarPlanning.test_ics_export_is_well_formed_and_escaped) ... ok
+test_intense_block_is_5h_and_avoids_busy_events (__main__.TestCalendarPlanning.test_intense_block_is_5h_and_avoids_busy_events) ... ok
+test_light_review_fits_a_final_remainder_below_45_min (__main__.TestCalendarPlanning.test_light_review_fits_a_final_remainder_below_45_min) ... ok
+test_light_review_is_one_hour (__main__.TestCalendarPlanning.test_light_review_is_one_hour) ... ok
+test_no_free_time_places_nothing_and_warns (__main__.TestCalendarPlanning.test_no_free_time_places_nothing_and_warns) ... ok
+test_past_exams_are_ignored (__main__.TestCalendarPlanning.test_past_exams_are_ignored) ... ok
+test_replanning_is_idempotent (__main__.TestCalendarPlanning.test_replanning_is_idempotent) ... ok
+test_rest_day_clears_planner_events_but_not_user_events (__main__.TestCalendarPlanning.test_rest_day_clears_planner_events_but_not_user_events) ... ok
+test_shortfall_is_reported_when_free_time_is_insufficient (__main__.TestCalendarPlanning.test_shortfall_is_reported_when_free_time_is_insufficient) ... ok
+test_small_gaps_below_45_min_are_not_used (__main__.TestCalendarPlanning.test_small_gaps_below_45_min_are_not_used) ... ok
+test_two_exams_compete_for_free_time_nearest_first (__main__.TestCalendarPlanning.test_two_exams_compete_for_free_time_nearest_first) ... ok
+test_two_exams_rest_day_only_if_all_say_rest (__main__.TestCalendarPlanning.test_two_exams_rest_day_only_if_all_say_rest) ... ok
+test_google_calls (__main__.TestGoogleBackend.test_google_calls) ... ok
+test_planner_runs_end_to_end_on_google_interface (__main__.TestGoogleBackend.test_planner_runs_end_to_end_on_google_interface) ... ok
+test_builtin_ve_equals_bruteforce_for_all_evidence (__main__.TestModel.test_builtin_ve_equals_bruteforce_for_all_evidence)
+Exact inference must agree with full-joint enumeration on every one of the 144 evidence settings. ... ok
+test_cpts_match_documented_design_parameters (__main__.TestModel.test_cpts_match_documented_design_parameters) ... ok
+test_days_bucket_and_mastery_threshold (__main__.TestModel.test_days_bucket_and_mastery_threshold) ... ok
+test_eu_is_probability_weighted_utility (__main__.TestModel.test_eu_is_probability_weighted_utility) ... ok
+test_joint_query_sums_to_one (__main__.TestModel.test_joint_query_sums_to_one) ... ok
+test_more_hard_concepts_lower_exam_success_under_rest (__main__.TestModel.test_more_hard_concepts_lower_exam_success_under_rest) ... ok
+test_pgmpy_ve_and_bp_match_builtin (__main__.TestModel.test_pgmpy_ve_and_bp_match_builtin) ... skipped 'pgmpy not installed'
+test_stress_lowers_value_of_intense_and_raises_rest (__main__.TestModel.test_stress_lowers_value_of_intense_and_raises_rest) ... ok
+test_ten_vars_valid_cpts (__main__.TestModel.test_ten_vars_valid_cpts) ... ok
+test_three_actions_and_adaptation (__main__.TestModel.test_three_actions_and_adaptation) ... ok
+test_tie_break_prefers_lower_stress (__main__.TestModel.test_tie_break_prefers_lower_stress) ... ok
+test_bad_exam_and_scenario_fields_rejected (__main__.TestValidation.test_bad_exam_and_scenario_fields_rejected) ... ok
+test_bad_json_file (__main__.TestValidation.test_bad_json_file) ... ok
+test_boundary_scores_accepted (__main__.TestValidation.test_boundary_scores_accepted) ... ok
+test_input_file_loads_multiple_exams (__main__.TestValidation.test_input_file_loads_multiple_exams) ... ok
+test_invalid_mastery_scores_rejected (__main__.TestValidation.test_invalid_mastery_scores_rejected) ... ok
+test_missing_concepts_rejected (__main__.TestValidation.test_missing_concepts_rejected) ... ok
+test_more_than_three_concepts_use_the_three_weakest (__main__.TestValidation.test_more_than_three_concepts_use_the_three_weakest) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.733s
+
+OK (skipped=1)

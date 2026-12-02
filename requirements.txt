@@ -1,0 +1,9 @@
+# --- core: the planner, the Bayes net (built-in Variable Elimination), tests and demo need only numpy ---
+numpy>=1.24
+
+# --- optional -------------------------------------------------------------------------------------------
+# pgmpy>=0.1.25                      # alternative inference engine:  python demo.py --engine pgmpy  (tests cross-check it)
+# google-api-python-client>=2.0      # live Google Calendar:           python demo.py --google
+# google-auth-oauthlib>=1.0
+# matplotlib>=3.7                    # only for tools/make_figures.py  (report figures)
+# reportlab>=4.0                     # only for tools/make_report.py   (REPORT.pdf)

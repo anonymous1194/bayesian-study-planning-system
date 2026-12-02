@@ -1,0 +1,206 @@
+# command : python demo.py
+# python  : 3.13.5 on Linux
+# run at  : 2026-12-02 06:41:17
+# exit    : 0
+
+Inference engine: builtin Variable Elimination
+=== Snapshot: best action vs. concept difficulties (hard = mastery < 60) ===
+#hard stress  days  best     EU(Intense) EU(Light  ) EU(Rest   )  P(good) P(stress hi)
+0     Low     9     Rest     64.0        75.8        82.4        0.88    0.12
+0     Low     5     Rest     64.4        74.7        77.4        0.83    0.13
+0     Low     2     Light    64.2        72.5        66.3        0.87    0.33
+0     High    9     Rest     51.0        64.1        79.7        0.88    0.18
+0     High    5     Rest     51.4        63.0        74.6        0.83    0.19
+0     High    2     Rest     51.4        60.8        63.3        0.73    0.21
+1     Low     9     Rest     60.4        68.3        70.4        0.76    0.13
+1     Low     5     Light    61.1        64.2        59.4        0.80    0.35
+1     Low     2     Intense  60.1        56.7        42.3        0.89    0.64
+1     High    9     Rest     47.6        56.5        67.4        0.76    0.20
+1     High    5     Rest     48.4        52.5        56.1        0.66    0.23
+1     High    2     Intense  48.1        45.0        38.3        0.89    0.91
+2     Low     9     Light    54.4        57.6        56.0        0.73    0.33
+2     Low     5     Intense  55.7        50.8        41.2        0.84    0.63
+2     Low     2     Intense  54.2        39.3        21.0        0.84    0.67
+2     High    9     Rest     41.5        45.7        52.9        0.62    0.21
+2     High    5     Intense  43.3        39.1        37.4        0.84    0.90
+2     High    2     Intense  42.9        27.9        16.2        0.84    0.92
+3     Low     9     Light    49.8        49.9        46.4        0.65    0.34
+3     Low     5     Intense  51.7        41.6        30.2        0.80    0.64
+3     Low     2     Intense  50.0        28.2        9.4         0.81    0.68
+3     High    9     Rest     36.8        37.9        43.3        0.53    0.22
+3     High    5     Intense  39.5        29.9        26.3        0.80    0.91
+3     High    2     Intense  39.0        17.1        4.2         0.81    0.93
+
+=== Struggling student (low mastery, calm) ===
+  exam: COSC 329 Final on 2026-12-12  mastery: {'Bayes nets': 30, 'Search/CSP': 25, 'Neural nets': 35}
+  Wed Dec 02  stress=Low 
+      COSC 329 Final   10d left, 3 hard | EU I= 49.8  L= 49.9  R= 46.4 | chosen: Light   (1h placed)
+  Thu Dec 03  stress=Low 
+      COSC 329 Final    9d left, 3 hard | EU I= 49.8  L= 49.9  R= 46.4 | chosen: Light   (1h placed)
+  Fri Dec 04  stress=Low 
+      COSC 329 Final    8d left, 3 hard | EU I= 49.8  L= 49.9  R= 46.4 | chosen: Light   (1h placed)
+  Sat Dec 05  stress=Low 
+      COSC 329 Final    7d left, 3 hard | EU I= 51.7  L= 41.6  R= 30.2 | chosen: Intense (5h placed)
+  Sun Dec 06  stress=High
+      COSC 329 Final    6d left, 2 hard | EU I= 43.3  L= 39.1  R= 37.4 | chosen: Intense (5h placed)
+  Mon Dec 07  stress=High   -> REST DAY (planner events cleared)
+      COSC 329 Final    5d left, 0 hard | EU I= 51.4  L= 63.0  R= 74.6 | chosen: Rest    (no study)
+  Tue Dec 08  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    4d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Wed Dec 09  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    3d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Thu Dec 10  stress=Low 
+      COSC 329 Final    2d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  Fri Dec 11  stress=Low 
+      COSC 329 Final    1d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  -> actions/day (I=Intense L=Light R=Rest; one letter per exam): L L L I I R R R L L | total scheduled 15h
+  -> final mastery: COSC 329 Final: {'Bayes nets': 80.0, 'Search/CSP': 85.0, 'Neural nets': 75.0}
+
+=== Advanced student (high mastery, calm) ===
+  exam: COSC 329 Final on 2026-12-12  mastery: {'Bayes nets': 90, 'Search/CSP': 85, 'Neural nets': 92}
+  Wed Dec 02  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final   10d left, 0 hard | EU I= 64.0  L= 75.8  R= 82.4 | chosen: Rest    (no study)
+  Thu Dec 03  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    9d left, 0 hard | EU I= 64.0  L= 75.8  R= 82.4 | chosen: Rest    (no study)
+  Fri Dec 04  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    8d left, 0 hard | EU I= 64.0  L= 75.8  R= 82.4 | chosen: Rest    (no study)
+  Sat Dec 05  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    7d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Sun Dec 06  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    6d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Mon Dec 07  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    5d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Tue Dec 08  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    4d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Wed Dec 09  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    3d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Thu Dec 10  stress=Low 
+      COSC 329 Final    2d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  Fri Dec 11  stress=Low 
+      COSC 329 Final    1d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  -> actions/day (I=Intense L=Light R=Rest; one letter per exam): R R R R R R R R L L | total scheduled 2h
+  -> final mastery: COSC 329 Final: {'Bayes nets': 100.0, 'Search/CSP': 95.0, 'Neural nets': 92}
+
+=== Mixed student (one weak concept, calm) ===
+  exam: COSC 329 Final on 2026-12-12  mastery: {'Bayes nets': 85, 'Search/CSP': 40, 'Neural nets': 88}
+  Wed Dec 02  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final   10d left, 1 hard | EU I= 60.4  L= 68.3  R= 70.4 | chosen: Rest    (no study)
+  Thu Dec 03  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    9d left, 1 hard | EU I= 60.4  L= 68.3  R= 70.4 | chosen: Rest    (no study)
+  Fri Dec 04  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    8d left, 1 hard | EU I= 60.4  L= 68.3  R= 70.4 | chosen: Rest    (no study)
+  Sat Dec 05  stress=Low 
+      COSC 329 Final    7d left, 1 hard | EU I= 61.1  L= 64.2  R= 59.4 | chosen: Light   (1h placed)
+  Sun Dec 06  stress=Low 
+      COSC 329 Final    6d left, 1 hard | EU I= 61.1  L= 64.2  R= 59.4 | chosen: Light   (1h placed)
+  Mon Dec 07  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    5d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Tue Dec 08  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    4d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Wed Dec 09  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    3d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Thu Dec 10  stress=Low 
+      COSC 329 Final    2d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  Fri Dec 11  stress=Low 
+      COSC 329 Final    1d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  -> actions/day (I=Intense L=Light R=Rest; one letter per exam): R R R L L R R R L L | total scheduled 4h
+  -> final mastery: COSC 329 Final: {'Bayes nets': 85, 'Search/CSP': 80.0, 'Neural nets': 88}
+
+=== Struggling AND burnt out (high stress) ===
+  exam: COSC 329 Final on 2026-12-12  mastery: {'Bayes nets': 30, 'Search/CSP': 25, 'Neural nets': 35}
+  Wed Dec 02  stress=High   -> REST DAY (planner events cleared)
+      COSC 329 Final   10d left, 3 hard | EU I= 36.8  L= 37.9  R= 43.3 | chosen: Rest    (no study)
+  Thu Dec 03  stress=Low 
+      COSC 329 Final    9d left, 3 hard | EU I= 49.8  L= 49.9  R= 46.4 | chosen: Light   (1h placed)
+  Fri Dec 04  stress=Low 
+      COSC 329 Final    8d left, 3 hard | EU I= 49.8  L= 49.9  R= 46.4 | chosen: Light   (1h placed)
+  Sat Dec 05  stress=Low 
+      COSC 329 Final    7d left, 3 hard | EU I= 51.7  L= 41.6  R= 30.2 | chosen: Intense (5h placed)
+  Sun Dec 06  stress=High
+      COSC 329 Final    6d left, 3 hard | EU I= 39.5  L= 29.9  R= 26.3 | chosen: Intense (5h placed)
+  Mon Dec 07  stress=High   -> REST DAY (planner events cleared)
+      COSC 329 Final    5d left, 0 hard | EU I= 51.4  L= 63.0  R= 74.6 | chosen: Rest    (no study)
+  Tue Dec 08  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    4d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Wed Dec 09  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    3d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Thu Dec 10  stress=Low 
+      COSC 329 Final    2d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  Fri Dec 11  stress=Low 
+      COSC 329 Final    1d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  -> actions/day (I=Intense L=Light R=Rest; one letter per exam): R L L I I R R R L L | total scheduled 14h
+  -> final mastery: COSC 329 Final: {'Bayes nets': 80.0, 'Search/CSP': 75.0, 'Neural nets': 75.0}
+
+=== Two exams (weak in one, strong in the other) ===
+  exam: Databases Final on 2026-12-09  mastery: {'SQL': 35, 'Normalization': 30, 'Transactions': 40}
+  exam: COSC 329 Final on 2026-12-14  mastery: {'Bayes nets': 88, 'Search/CSP': 90, 'Neural nets': 85}
+  Wed Dec 02  stress=Low 
+      Databases Final   7d left, 3 hard | EU I= 51.7  L= 41.6  R= 30.2 | chosen: Intense (5h placed)
+      COSC 329 Final   12d left, 0 hard | EU I= 64.0  L= 75.8  R= 82.4 | chosen: Rest    (no study)
+  Thu Dec 03  stress=High
+      Databases Final   6d left, 3 hard | EU I= 39.5  L= 29.9  R= 26.3 | chosen: Intense (5h placed)
+      COSC 329 Final   11d left, 0 hard | EU I= 51.0  L= 64.1  R= 79.7 | chosen: Rest    (no study)
+  Fri Dec 04  stress=High   -> REST DAY (planner events cleared)
+      Databases Final   5d left, 0 hard | EU I= 51.4  L= 63.0  R= 74.6 | chosen: Rest    (no study)
+      COSC 329 Final   10d left, 0 hard | EU I= 51.0  L= 64.1  R= 79.7 | chosen: Rest    (no study)
+  Sat Dec 05  stress=Low    -> REST DAY (planner events cleared)
+      Databases Final   4d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+      COSC 329 Final    9d left, 0 hard | EU I= 64.0  L= 75.8  R= 82.4 | chosen: Rest    (no study)
+  Sun Dec 06  stress=Low    -> REST DAY (planner events cleared)
+      Databases Final   3d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+      COSC 329 Final    8d left, 0 hard | EU I= 64.0  L= 75.8  R= 82.4 | chosen: Rest    (no study)
+  Mon Dec 07  stress=Low 
+      Databases Final   2d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+      COSC 329 Final    7d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Tue Dec 08  stress=Low 
+      Databases Final   1d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+      COSC 329 Final    6d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Wed Dec 09  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    5d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Thu Dec 10  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    4d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Fri Dec 11  stress=Low    -> REST DAY (planner events cleared)
+      COSC 329 Final    3d left, 0 hard | EU I= 64.4  L= 74.7  R= 77.4 | chosen: Rest    (no study)
+  Sat Dec 12  stress=Low 
+      COSC 329 Final    2d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  Sun Dec 13  stress=Low 
+      COSC 329 Final    1d left, 0 hard | EU I= 64.2  L= 72.5  R= 66.3 | chosen: Light   (1h placed)
+  -> actions/day (I=Intense L=Light R=Rest; one letter per exam): IR IR RR RR RR LR LR R R R L L | total scheduled 14h
+  -> final mastery: Databases Final: {'SQL': 75.0, 'Normalization': 80.0, 'Transactions': 70.0}; COSC 329 Final: {'Bayes nets': 98.0, 'Search/CSP': 90, 'Neural nets': 95.0}
+
+=== Struggling but calendar is packed (shortfall demo) ===
+  exam: COSC 329 Final on 2026-12-06  mastery: {'Bayes nets': 30, 'Search/CSP': 25, 'Neural nets': 35}
+  Wed Dec 02  stress=Low 
+      COSC 329 Final    4d left, 3 hard | EU I= 51.7  L= 41.6  R= 30.2 | chosen: Intense (2h placed)
+      !! SHORTFALL: COSC 329 Final: Intense wanted 5h but only 2.0h fit in the free time on Wed Dec 02 (short by 3.0h) - free up time or move commitments
+  Thu Dec 03  stress=High
+      COSC 329 Final    3d left, 3 hard | EU I= 39.5  L= 29.9  R= 26.3 | chosen: Intense (2h placed)
+      !! SHORTFALL: COSC 329 Final: Intense wanted 5h but only 2.0h fit in the free time on Thu Dec 03 (short by 3.0h) - free up time or move commitments
+  Fri Dec 04  stress=High
+      COSC 329 Final    2d left, 3 hard | EU I= 39.0  L= 17.1  R=  4.2 | chosen: Intense (2h placed)
+      !! SHORTFALL: COSC 329 Final: Intense wanted 5h but only 2.0h fit in the free time on Fri Dec 04 (short by 3.0h) - free up time or move commitments
+  Sat Dec 05  stress=High
+      COSC 329 Final    1d left, 3 hard | EU I= 39.0  L= 17.1  R=  4.2 | chosen: Intense (2h placed)
+      !! SHORTFALL: COSC 329 Final: Intense wanted 5h but only 2.0h fit in the free time on Sat Dec 05 (short by 3.0h) - free up time or move commitments
+  -> actions/day (I=Intense L=Light R=Rest; one letter per exam): I I I I | total scheduled 8h
+  -> final mastery: COSC 329 Final: {'Bayes nets': 60.0, 'Search/CSP': 55.0, 'Neural nets': 55.0}
+
+=== Adaptation summary: first-day decision per scenario (EU of every action) ===
+scenario                                            exam            days hard stress EU I / L / R              chosen
+Struggling student (low mastery, calm)              COSC 329 Final  10   3    Low     49.8 /  49.9 /  46.4     Light
+Advanced student (high mastery, calm)               COSC 329 Final  10   0    Low     64.0 /  75.8 /  82.4     Rest
+Mixed student (one weak concept, calm)              COSC 329 Final  10   1    Low     60.4 /  68.3 /  70.4     Rest
+Struggling AND burnt out (high stress)              COSC 329 Final  10   3    High    36.8 /  37.9 /  43.3     Rest
+Two exams (weak in one, strong in the other)        Databases Final 7    3    Low     51.7 /  41.6 /  30.2     Intense
+Two exams (weak in one, strong in the other)        COSC 329 Final  12   0    Low     64.0 /  75.8 /  82.4     Rest
+Struggling but calendar is packed (shortfall demo)  COSC 329 Final  4    3    Low     51.7 /  41.6 /  30.2     Intense
+
+=== Whole-plan summary ===
+Struggling student (low mastery, calm)              L L L I I R R R L L                      15h scheduled, 0 shortfall warning(s)
+Advanced student (high mastery, calm)               R R R R R R R R L L                      2h scheduled, 0 shortfall warning(s)
+Mixed student (one weak concept, calm)              R R R L L R R R L L                      4h scheduled, 0 shortfall warning(s)
+Struggling AND burnt out (high stress)              R L L I I R R R L L                      14h scheduled, 0 shortfall warning(s)
+Two exams (weak in one, strong in the other)        IR IR RR RR RR LR LR R R R L L           14h scheduled, 0 shortfall warning(s)
+Struggling but calendar is packed (shortfall demo)  I I I I                                  8h scheduled, 4 shortfall warning(s)
+
+Wrote out/scenario_*.ics (import into Google/Apple/Outlook calendar).

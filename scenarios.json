@@ -1,0 +1,120 @@
+{
+  "scenarios": {
+    "Struggling student (low mastery, calm)": {
+      "start": "2026-12-02",
+      "stress": "Low",
+      "exams": [
+        {
+          "name": "COSC 329 Final",
+          "date": "2026-12-12",
+          "mastery": {
+            "Bayes nets": 30,
+            "Search/CSP": 25,
+            "Neural nets": 35
+          }
+        }
+      ]
+    },
+    "Advanced student (high mastery, calm)": {
+      "start": "2026-12-02",
+      "stress": "Low",
+      "exams": [
+        {
+          "name": "COSC 329 Final",
+          "date": "2026-12-12",
+          "mastery": {
+            "Bayes nets": 90,
+            "Search/CSP": 85,
+            "Neural nets": 92
+          }
+        }
+      ]
+    },
+    "Mixed student (one weak concept, calm)": {
+      "start": "2026-12-02",
+      "stress": "Low",
+      "exams": [
+        {
+          "name": "COSC 329 Final",
+          "date": "2026-12-12",
+          "mastery": {
+            "Bayes nets": 85,
+            "Search/CSP": 40,
+            "Neural nets": 88
+          }
+        }
+      ]
+    },
+    "Struggling AND burnt out (high stress)": {
+      "start": "2026-12-02",
+      "stress": "High",
+      "exams": [
+        {
+          "name": "COSC 329 Final",
+          "date": "2026-12-12",
+          "mastery": {
+            "Bayes nets": 30,
+            "Search/CSP": 25,
+            "Neural nets": 35
+          }
+        }
+      ]
+    },
+    "Two exams (weak in one, strong in the other)": {
+      "start": "2026-12-02",
+      "stress": "Low",
+      "exams": [
+        {
+          "name": "Databases Final",
+          "date": "2026-12-09",
+          "mastery": {
+            "SQL": 35,
+            "Normalization": 30,
+            "Transactions": 40
+          }
+        },
+        {
+          "name": "COSC 329 Final",
+          "date": "2026-12-14",
+          "mastery": {
+            "Bayes nets": 88,
+            "Search/CSP": 90,
+            "Neural nets": 85
+          }
+        }
+      ]
+    },
+    "Struggling but calendar is packed (shortfall demo)": {
+      "start": "2026-12-02",
+      "stress": "Low",
+      "busy": [
+        {
+          "title": "Classes",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "title": "Lab",
+          "start": "12:30",
+          "end": "17:00"
+        },
+        {
+          "title": "Part-time work",
+          "start": "17:30",
+          "end": "20:00"
+        }
+      ],
+      "exams": [
+        {
+          "name": "COSC 329 Final",
+          "date": "2026-12-06",
+          "mastery": {
+            "Bayes nets": 30,
+            "Search/CSP": 25,
+            "Neural nets": 35
+          }
+        }
+      ]
+    }
+  }
+}
